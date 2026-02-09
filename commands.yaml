@@ -1,0 +1,6 @@
+groups:
+  - name: "GENERAL"
+    commands:
+      - keyword: quack
+        command: echo "quack quack"
+        help: Use when you need to quack
